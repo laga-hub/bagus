@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyTube - YouTube Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="logo">▶ <span>MyTube</span></div>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Telusuri video...">
+      <button onclick="searchVideos()">Cari</button>
+    </div>
+    <div class="user-profile">Akun</div>
+  </header>
+
+  <!-- Pemutar Video Utama (Muncul saat video diklik) -->
+  <section id="playerSection" class="player-section hidden">
+    <div class="video-wrapper">
+      <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+    </div>
+    <h2 id="videoTitle">Judul Video</h2>
+    <p id="videoChannel">Nama Channel</p>
+    <button class="close-btn" onclick="closePlayer()">Tutup Pemutar</button>
+  </section>
+
+  <!-- Daftar Video (Beranda) -->
+  <main class="video-grid" id="videoGrid">
+    <!-- Video akan dimuat otomatis oleh JavaScript -->
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
